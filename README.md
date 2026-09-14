@@ -12,7 +12,7 @@
 
 ## Sobre mim
 
-Estudante de tecnologia no 3º semestre, com foco em desenvolvimento de software e aprimoramento contínuo.
+Estudante de tecnologia no 4º semestre, com foco em desenvolvimento de software e aprimoramento contínuo.
 
 ---
 
